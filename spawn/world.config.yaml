@@ -1,0 +1,5 @@
+name: "Orchard Munch"
+description: "Can you beat the computer? Take turns eating apples in this quiet 5 × 6 strategy puzzle. Whoever eats the red poison apple loses."
+cover: cdn/value.044a6286971c0e89fde85a2d57dee044c303134b1853651d4f48bbeeeb30236b.png
+engine:
+  core: 2
